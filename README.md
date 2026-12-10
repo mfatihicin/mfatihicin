@@ -17,11 +17,15 @@ I design and build large public-sector systems end to end — ticketing, turnsti
 | [Netgaze](https://mfatihicin.com/apps/netgaze/) | Network scanner and Wi-Fi analysis |
 | [MasaPlay](https://mfatihicin.com/apps/masaplay/) | Okey, Backgammon (Tavla), Batak, Pişti — online with friends or offline |
 
+## Open source
+
+- [TrValidators](https://github.com/mfatihicin/TrValidators) — zero-dependency .NET validators for Turkish ID numbers (TCKN), tax numbers (VKN) and IBAN. On NuGet: [`TrValidators`](https://www.nuget.org/packages/TrValidators)
+
 ## Links
 
 - Website: [mfatihicin.com](https://mfatihicin.com) · [Resume](https://mfatihicin.com/en/resume) · [Projects](https://mfatihicin.com/en/projects/)
 - Free online tools: [mfatihicin.com/en/tools/](https://mfatihicin.com/en/tools/)
-- LinkedIn: [linkedin.com/in/mfatihicin](https://www.linkedin.com/in/mfatihicin)
+- LinkedIn: [linkedin.com/in/mfatihicin](https://www.linkedin.com/in/mfatihicin) · NuGet: [nuget.org/profiles/mfatihicin](https://www.nuget.org/profiles/mfatihicin) · YouTube: [@mfatihicin](https://www.youtube.com/@mfatihicin)
 
 ---
 
