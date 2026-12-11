@@ -25,7 +25,7 @@ I design and build large public-sector systems end to end — ticketing, turnsti
 
 - Website: [mfatihicin.com](https://mfatihicin.com) · [Resume](https://mfatihicin.com/en/resume) · [Projects](https://mfatihicin.com/en/projects/)
 - Free online tools: [mfatihicin.com/en/tools/](https://mfatihicin.com/en/tools/)
-- LinkedIn: [linkedin.com/in/mfatihicin](https://www.linkedin.com/in/mfatihicin) · NuGet: [nuget.org/profiles/mfatihicin](https://www.nuget.org/profiles/mfatihicin) · YouTube: [@mfatihicin](https://www.youtube.com/@mfatihicin)
+- LinkedIn: [linkedin.com/in/mfatihicin](https://www.linkedin.com/in/mfatihicin) · NuGet: [nuget.org/profiles/mfatihicin](https://www.nuget.org/profiles/mfatihicin) · YouTube: [@mfatihicin](https://www.youtube.com/@mfatihicin) · DEV: [dev.to/mfatihicin](https://dev.to/mfatihicin)
 
 ---
 
